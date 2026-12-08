@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 140 322 322"><rect x="140" y="140" width="322" height="322" rx="64" fill="#0b0d0f"/><g transform="translate(5 2)">
+ <path fill="#ffffff" transform="translate(190 256) matrix(1 .577 0 1 0 0)" d="M0 0h33v103h65v34H0z"/>
+ <g fill="#22e06b">
+  <path transform="translate(262 296) matrix(1 -.577 0 1 0 0)" d="M0 0h150v30H28v68H0z"/>
+  <path transform="translate(295 312) matrix(1 -.577 0 1 0 0)" d="M0 0h117v32H32v22h85v32H32v22h85v32H0z"/>
+ </g>
+ <g stroke="#22e06b" stroke-width="4.5" fill="none">
+  <path d="M269.5 215v18l11 12v41"/>
+  <path d="M297.5 172v103"/>
+  <path d="M330 195h-14v71"/>
+  <path d="M342 207v44"/>
+ </g>
+ <g fill="#22e06b">
+  <rect x="285" y="148" width="25" height="25" rx="2"/>
+  <rect x="257" y="191" width="25" height="25" rx="2"/>
+  <rect x="329" y="183" width="25" height="25" rx="2"/>
+ </g>
+</g></svg>

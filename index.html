@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lógica ERP | Consultoria e Implantação do Bling ERP</title>
+<meta name="claude:search" content="Site institucional de uma consultoria de implantação do Bling ERP, com seções de soluções, comparativo antes e depois, sobre a empresa e contato. Visual escuro com verde de destaque, painel ilustrativo de operação e botões para WhatsApp. Parece uma landing page de serviço B2B ou portfólio de consultor.">
+<meta name="description" content="Consultoria e implantação do Bling ERP para lojas físicas e e-commerce. Estoque, pedidos e NF-e organizados, com atendimento online para todo o Brasil.">
+<meta name="theme-color" content="#0b0d0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lógica ERP | Consultoria e Implantação do Bling ERP">
+<meta property="og:description" content="Gestão com lógica. Negócios sem caos. Implantação, treinamento e suporte no Bling ERP.">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://b4g4rini.github.io/logica-erp-site/og-image.png">
+<meta property="og:url" content="https://b4g4rini.github.io/logica-erp-site/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://b4g4rini.github.io/logica-erp-site/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: técnico, calmo e direto — consultor que resolve, sem exagero.
+   IDEA: um painel de operação bem configurado: tudo no lugar, tudo conectado.
+   PICTURE: painel ilustrativo da operação (canais, estoque, notas) no herói.
+   COLOUR and TYPE: grafite da marca + verde da logo como único acento; Space Grotesk / Inter.
+   LAYOUT: barra fixa, herói em duas colunas, seções em faixas, contato com cartões. */
+:root{color-scheme:dark;--bg:#0b0d0f;--bg2:#101316;--card:#13171b;--line:#22282e;--ink:#eef2f0;--mute:#9aa4a0;--dim:#6b7470;--g:#22e06b;--g2:#16b455;--gbg:rgba(34,224,107,.08)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--line)}
+.tag{font:500 12.5px/1 "JetBrains Mono",monospace;color:var(--mute);display:inline-flex;gap:10px;align-items:center}
+.tag b{color:var(--g);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:8px;font:600 15px/1 Inter,sans-serif;text-decoration:none;transition:transform .15s,background .15s}
+.btn.pri{background:var(--g);color:#04130a}.btn.pri:hover{background:#3cf27f;transform:translateY(-1px)}
+.btn.sec{color:var(--ink);border:1px solid var(--line)}.btn.sec:hover{border-color:var(--g)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,13,15,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px "Space Grotesk",sans-serif}
+.brand img{height:40px;width:auto}
+.menu{display:flex;gap:28px;margin-left:auto;list-style:none;padding:0}
+.menu a{text-decoration:none;color:var(--mute);font-size:14.5px}.menu a:hover{color:var(--ink)}
+.nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.tog{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;width:44px;height:44px;color:var(--ink);font-size:20px;cursor:pointer}
+@media(max-width:820px){
+ .tog{display:block}.nav .btn{display:none}
+ .menu{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);margin:0}
+ .menu.open{display:flex}.menu a{display:block;padding:16px max(5vw,18px);font-size:16px;border-top:1px solid var(--line)}
+}
+</style>
+<header class="nav">
+ <div class="wrap">
+  <a class="brand" href="#topo" aria-label="Lógica ERP — início">
+   <img src="logo.svg" alt="" width="34" height="44">
+   Lógica ERP
+  </a>
+  <button class="tog" id="tog" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+  <ul class="menu" id="menu">
+   <li><a href="#solucoes">Soluções</a></li>
+   <li><a href="#comparativo">Comparativo</a></li>
+   <li><a href="#sobre">Sobre</a></li>
+   <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a class="btn pri wa" href="#contato">Fale comigo →</a>
+ </div>
+</header>
+
+<style>
+.hero{position:relative;padding:clamp(56px,8vw,104px) 0 clamp(64px,8vw,110px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse 80% 70% at 70% 40%,#000 20%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,64px);margin:18px 0 22px}
+.hero h1 span{color:var(--g);display:block}
+.lead{color:var(--mute);font-size:clamp(16px,1.4vw,18px);max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 28px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--dim);font-size:13.5px}
+.meta span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--g);margin-right:8px;vertical-align:1px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="topo">
+ <div class="wrap">
+  <div>
+   <span class="tag"><b>&gt;_</b> Consultoria &amp; implantação Bling ERP</span>
+   <h1>Gestão com lógica. <span>Negócios sem caos.</span></h1>
+   <p class="lead">Especialista em implantação do Bling ERP. Organizo suas operações, conecto seus canais de venda e transformo dados em decisões — do primeiro pedido à escala.</p>
+   <div class="ctas">
+    <a class="btn pri wa" href="#contato">Solicite um diagnóstico →</a>
+    <a class="btn sec" href="#solucoes">Conheça as soluções</a>
+   </div>
+   <div class="meta"><span>Atendimento online para todo o Brasil</span><span>Projeto conduzido pessoalmente</span></div>
+  </div>
+
+<style>
+.panel{background:linear-gradient(180deg,#14191d,#0f1215);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 30px 80px -30px rgba(34,224,107,.25),0 0 0 1px rgba(34,224,107,.06) inset}
+.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.ph strong{font:700 15px "Space Grotesk",sans-serif}
+.live{font:500 12px "JetBrains Mono",monospace;color:var(--g);display:flex;align-items:center;gap:7px}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--g);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi small{display:block;color:var(--dim);font-size:12px}
+.kpi b{font:700 clamp(18px,2vw,22px) "Space Grotesk",sans-serif;white-space:nowrap}
+.kpi i{font-style:normal;color:var(--g);font-size:12px}
+.ch{font-size:13px;color:var(--mute);margin-bottom:8px}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:13.5px;padding:7px 0;border-top:1px solid var(--line)}
+.bar{height:8px;border-radius:4px;background:#1b2126;overflow:hidden}
+.bar span{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--g2),var(--g))}
+.row em{font-style:normal;text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.foot{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font:500 11.5px "JetBrains Mono",monospace;color:var(--dim)}
+</style>
+  <figure class="panel" style="margin:0" aria-label="Ilustração de um painel de operação organizado no Bling">
+   <div class="ph"><strong>Operação conectada</strong><span class="live">sincronizado</span></div>
+   <div class="kpis">
+    <div class="kpi"><small>Pedidos hoje</small><b>128</b> <i>▲ 12%</i></div>
+    <div class="kpi"><small>NF-e emitidas</small><b>121</b> <i>sem rejeição</i></div>
+    <div class="kpi"><small>Estoque</small><b>100%</b> <i>conferido</i></div>
+   </div>
+   <p class="ch">Vendas por canal</p>
+   <div id="canais"></div>
+   <figcaption class="foot"><span>// lógica.001</span><span>ilustração · dados de exemplo</span></figcaption>
+  </figure>
+ </div>
+</section>
+
+<style>
+.head{max-width:720px;margin-bottom:clamp(36px,5vw,56px)}
+.head h2{font-size:clamp(30px,4vw,46px);margin:16px 0 16px}
+.head p{color:var(--mute);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(34,224,107,.45);transform:translateY(-3px)}
+.ic{width:46px;height:46px;border-radius:10px;background:var(--gbg);display:grid;place-items:center;margin-bottom:20px}
+.ic svg{width:24px;height:24px;stroke:var(--g);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:21px;margin-bottom:10px}
+.card p{color:var(--mute);font-size:15.5px}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="solucoes">
+ <div class="wrap">
+  <div class="head">
+   <span class="tag"><b>// 01</b> Nossas soluções</span>
+   <h2>Como a Lógica ERP resolve problemas reais com o Bling.</h2>
+   <p>Cada funcionalidade do Bling é configurada para eliminar o retrabalho, conectar o que estava isolado e dar clareza a quem decide.</p>
+  </div>
+  <div class="cards">
+   <article class="card">
+    <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div>
+    <h3>Organização inteligente</h3>
+    <p>Cadastro de produtos, controle de estoque e gestão financeira centralizados em um só sistema. Fim das planilhas espalhadas e da informação perdida.</p>
+   </article>
+   <article class="card">
+    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></div>
+    <h3>Integração de canais</h3>
+    <p>Loja física, e-commerce e marketplaces conectados ao Bling. Estoque sincronizado e pedidos centralizados, para não vender o que não tem.</p>
+   </article>
+   <article class="card">
+    <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg></div>
+    <h3>Decisão com dados</h3>
+    <p>Relatórios claros sobre vendas, estoque e financeiro. Você deixa de adivinhar o próximo passo e passa a decidir com previsibilidade.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<style>
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15.5px}
+.cmp th{text-align:left;font:500 12.5px "JetBrains Mono",monospace;color:var(--dim);padding:16px 22px;border-bottom:1px solid var(--line);background:var(--bg2)}
+.cmp td{padding:18px 22px;border-top:1px solid var(--line);vertical-align:top}
+.cmp td:first-child{font-weight:600;width:24%}
+.cmp td:nth-child(2){color:var(--dim)}
+.cmp td:nth-child(2)::before{content:"✕  ";color:#e0564e}
+.cmp td:nth-child(3)::before{content:"✓  ";color:var(--g)}
+.cmp th:last-child{color:var(--g)}
+.close{margin-top:28px;font:500 clamp(18px,2vw,22px) "Space Grotesk",sans-serif;color:var(--mute)}
+.close b{color:var(--ink)}
+@media(max-width:700px){
+ .cmp thead{display:none}.cmp tr{display:grid;padding:16px 18px;border-top:1px solid var(--line)}.cmp tr:first-child{border-top:0}
+ .cmp td{border:0;padding:3px 0;width:auto!important}.cmp td:first-child{font-size:16.5px;margin-bottom:4px}
+}
+</style>
+<section class="band" id="comparativo">
+ <div class="wrap">
+  <div class="head">
+   <span class="tag"><b>// 02</b> Antes e depois</span>
+   <h2>O impacto real de um Bling bem implantado.</h2>
+   <p>Veja como a implantação transforma cada área da sua operação — do caos à previsibilidade.</p>
+  </div>
+  <table class="cmp">
+   <thead><tr><th>Área</th><th>Antes</th><th>Depois com a Lógica ERP</th></tr></thead>
+   <tbody id="linhas"></tbody>
+  </table>
+  <p class="close">Menos retrabalho. Mais previsibilidade. <b>Esse é o efeito Lógica ERP.</b></p>
+ </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.about .txt p{color:var(--mute);margin-bottom:16px;font-size:16.5px}
+.about .txt p.big{color:var(--ink);font:500 clamp(19px,2vw,23px)/1.4 "Space Grotesk",sans-serif}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.steps b{display:grid;place-items:center;width:40px;height:40px;border-radius:9px;background:var(--gbg);color:var(--g);font:700 16px "Space Grotesk",sans-serif}
+.steps strong{display:block;font-family:"Space Grotesk",sans-serif}
+.steps span{color:var(--mute);font-size:14.5px}
+.mvv{display:grid;gap:14px;align-content:start}
+.mvv div{border:1px solid var(--line);border-left:3px solid var(--g);border-radius:12px;padding:22px 24px;background:var(--bg2)}
+.mvv h3{font:500 12.5px "JetBrains Mono",monospace;color:var(--g);margin-bottom:8px;letter-spacing:.04em}
+.mvv p{font-size:16px}
+.quote{margin-top:8px;color:var(--mute);font-style:italic}
+@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sobre">
+ <div class="wrap">
+  <div class="head">
+   <span class="tag"><b>// 03</b> Sobre a empresa</span>
+   <h2>Tecnologia com propósito. Lógica em cada processo.</h2>
+  </div>
+  <div class="about">
+   <div class="txt">
+    <p class="big">A Lógica ERP nasceu de uma convicção simples: gestão não precisa ser complicada — precisa ser lógica.</p>
+    <p>Trabalho para que você gaste menos tempo com retrabalho e mais tempo crescendo. Pela implantação do Bling ERP, conecto, organizo e dou previsibilidade a cada etapa da sua operação.</p>
+    <p>Cada projeto é conduzido pessoalmente, em três etapas:</p>
+    <ol class="steps">
+     <li><b>1</b><div><strong>Diagnóstico</strong><span>Entendo como sua empresa vende, compra e emite notas hoje, e onde estão os gargalos.</span></div></li>
+     <li><b>2</b><div><strong>Implantação</strong><span>Configuro o Bling sob medida: cadastros, estoque, fiscal, financeiro e integrações.</span></div></li>
+     <li><b>3</b><div><strong>Treinamento e otimização</strong><span>Treino sua equipe e acompanho os primeiros dias para ajustar o que for preciso.</span></div></li>
+    </ol>
+   </div>
+   <div class="mvv">
+    <div><h3>MISSÃO</h3><p>Simplificar a gestão empresarial com tecnologia acessível e lógica de negócio.</p></div>
+    <div><h3>VISÃO</h3><p>Ser referência em implantação do Bling para empresas que querem crescer com organização e previsibilidade.</p></div>
+    <div><h3>VALORES</h3><p>Clareza em cada entrega, melhoria contínua e compromisso real com o resultado do cliente.</p></div>
+    <p class="quote">“Meu compromisso é com a tecnologia que gera resultado — não com tecnologia pela tecnologia.”</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{background:radial-gradient(ellipse 70% 80% at 50% 0%,rgba(34,224,107,.09),transparent 70%)}
+.contact .head{margin-inline:auto;text-align:center}
+.chans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:980px;margin:0 auto}
+.chan{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;text-decoration:none;transition:border-color .2s,transform .2s}
+.chan:hover{border-color:var(--g);transform:translateY(-3px)}
+.chan small{font:500 12px "JetBrains Mono",monospace;color:var(--dim);letter-spacing:.04em}
+.chan b{font:700 18px "Space Grotesk",sans-serif;overflow-wrap:anywhere}
+.chan span{color:var(--mute);font-size:14px}
+.chan.main{border-color:rgba(34,224,107,.5);background:linear-gradient(180deg,rgba(34,224,107,.1),var(--card))}
+.chan.main b{color:var(--g)}
+.cta-c{text-align:center;margin-top:36px}
+@media(max-width:820px){.chans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contato">
+ <div class="wrap">
+  <div class="head">
+   <span class="tag"><b>// 04</b> Contato</span>
+   <h2>Pronto para organizar a sua gestão?</h2>
+   <p>Vamos conversar sobre como a implantação do Bling ERP pode transformar a operação do seu negócio. Atendimento direto, sem intermediários.</p>
+  </div>
+  <div class="chans">
+   <a class="chan main wa" href="#" target="_blank" rel="noopener"><small>WHATSAPP</small><b>(14) 99870-0647</b><span>Resposta mais rápida</span></a>
+   <a class="chan" href="mailto:logica.erp.br@gmail.com"><small>E-MAIL</small><b>logica.erp.br@gmail.com</b><span>Para propostas e orçamentos</span></a>
+   <a class="chan" href="https://www.instagram.com/logica.erp.br/" target="_blank" rel="noopener"><small>INSTAGRAM</small><b>@logica.erp.br</b><span>Dicas práticas de Bling</span></a>
+  </div>
+  <div class="cta-c"><a class="btn pri wa" href="#" target="_blank" rel="noopener">Solicite um diagnóstico pelo WhatsApp →</a></div>
+ </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--dim);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.fb{display:inline-flex;align-items:center;gap:10px}.fb img{height:28px;width:auto}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .15s}
+.float:hover{transform:scale(1.07)}
+.float svg{width:30px;height:30px;fill:#fff}
+</style>
+<footer>
+ <div class="wrap">
+  <span class="fb"><img src="logo.svg" alt="" width="22" height="28">© <span id="ano">2026</span> Lógica ERP · Consultoria independente em Bling ERP · Jaú/SP</span>
+  <span>Bling é marca de seus respectivos titulares.</span>
+ </div>
+</footer>
+<a class="float wa" href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+ <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4z"/></svg>
+</a>
+
+<script>
+{
+const WA="https://wa.me/5514998700647?text="+encodeURIComponent("Olá! Vim pelo site da Lógica ERP e quero organizar meu Bling.");
+document.querySelectorAll(".wa").forEach(a=>{a.href=WA;a.target="_blank";a.rel="noopener"});
+
+const canais=[["Loja física",38],["Mercado Livre",27],["Shopee",19],["Site próprio",16]];
+document.getElementById("canais").innerHTML=canais.map(([n,v])=>`<div class="row"><span>${n}</span><div class="bar"><span style="width:${v/38*100}%"></span></div><em>${v}%</em></div>`).join("");
+
+const linhas=[
+ ["Organização de dados","Planilhas espalhadas e informações perdidas","Tudo centralizado em um só sistema"],
+ ["Controle de estoque","Estoque divergente entre os canais de venda","Saldo sincronizado entre loja e marketplaces"],
+ ["Gestão de pedidos","Vendas canceladas por falta de controle","Pedidos centralizados em um fluxo único"],
+ ["Emissão fiscal","Notas com erros e retrabalho manual","Emissão padronizada, com menos rejeições"],
+ ["Tomada de decisão","Decisões baseadas em achismo","Relatórios claros para decidir com segurança"],
+ ["Acesso e segurança","Informação solta e sem controle de acesso","Usuários com permissões definidas no sistema"]
+];
+document.getElementById("linhas").innerHTML=linhas.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
+
+const tog=document.getElementById("tog"),menu=document.getElementById("menu");
+tog.addEventListener("click",()=>{const o=menu.classList.toggle("open");tog.setAttribute("aria-expanded",o);tog.textContent=o?"✕":"☰"});
+menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");tog.setAttribute("aria-expanded","false");tog.textContent="☰"}));
+document.getElementById("ano").textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>

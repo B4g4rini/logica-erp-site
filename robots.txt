@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://b4g4rini.github.io/logica-erp-site/sitemap.xml
